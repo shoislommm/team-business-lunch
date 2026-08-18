@@ -35,7 +35,7 @@ const en = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Business Lunch with Founder and CEO of Topar, ideas and stories that inspire the next generation.",
+      "Business Lunch with Abbos Halmuratov, Founder and CEO of Topar, ideas and stories that inspire the next generation.",
     dateLine: "25 August · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Date",
@@ -241,7 +241,7 @@ const ru: Dictionary = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Деловой ланч с основателем и генеральным директором Topar. Идеи и истории, которые вдохновляют новое поколение.",
+      "Деловой ланч с Аббосом Халмуратовым, основателем и генеральным директором Topar. Идеи и истории, которые вдохновляют новое поколение.",
     dateLine: "25 августа · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Дата",
@@ -446,7 +446,7 @@ const uz: Dictionary = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Topar asoschisi va bosh direktori bilan biznes tushlik, keyingi avlodni ilhomlantiradigan g'oyalar va hikoyalar.",
+      "Topar asoschisi va bosh direktori Abbos Halmuratov bilan biznes tushlik, keyingi avlodni ilhomlantiradigan g'oyalar va hikoyalar.",
     dateLine: "25-avgust · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Sana",
