@@ -18,7 +18,7 @@ export function SeatBadge({ label, variant = "dark", className = "" }: SeatBadge
 
   return (
     <span
-      className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-bold uppercase tracking-eyebrow ${palette} ${className}`}
+      className={`inline-flex items-center gap-2 rounded-full border px-4 py-2  text-xs font-bold uppercase tracking-eyebrow ${palette} ${className}`}
     >
       <span className="relative flex h-2 w-2" aria-hidden="true">
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-red opacity-60 motion-reduce:animate-none" />

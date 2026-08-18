@@ -32,7 +32,7 @@ export function SeatCounter({ reserved }: SeatCounterProps) {
       />
       <div className="relative mx-auto max-w-5xl px-5 py-24 text-center sm:px-8 lg:py-32">
         <Reveal>
-          <p className="font-display text-6xl font-black uppercase leading-none tracking-tight text-balance text-white sm:text-7xl lg:text-8xl">
+          <p className="font-display text-5xl font-black uppercase leading-none tracking-tight text-balance text-white sm:text-7xl lg:text-8xl">
             {hasLiveCount ? (
               <>
                 {remaining}

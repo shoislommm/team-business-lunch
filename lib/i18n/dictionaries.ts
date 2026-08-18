@@ -9,11 +9,11 @@ const en = {
   meta: {
     title: "Books, Business & Beyond: The TOPAR Journey — TEAM University",
     description:
-      "An intimate Business Lunch with the people behind the businesses, ideas and stories that inspire the next generation. 25 August, 13:00, Bon! Cafe. Only 20 seats.",
+      "Business Lunch with Founder and CEO of Topar",
     registerTitle:
       "Reserve Your Seat — Books, Business & Beyond: The TOPAR Journey",
     registerDescription:
-      "Reserve one of only 20 seats at the TEAM University Business Lunch with Abbos Xalmuratov, Founder & CEO of TOPAR.UZ. 25 August, 13:00, Bon! Cafe.",
+      "Reserve one of only 20 seats at the TEAM University Business Lunch with Abbos Halmuratov, Founder & CEO of TOPAR.UZ. 25 August, 13:00, Bon! Cafe.",
   },
   languages: {
     en: "English",
@@ -35,7 +35,7 @@ const en = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "An intimate Business Lunch with the people behind the businesses, ideas and stories that inspire the next generation.",
+      "Business Lunch with Founder and CEO of Topar, ideas and stories that inspire the next generation.",
     dateLine: "25 August · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Date",
@@ -47,16 +47,16 @@ const en = {
   },
   concept: {
     eyebrow: "The Concept",
-    heading: "One Lunch. Two Perspectives. A Lot to Talk About.",
+    heading: "One Lunch. A Lot to Talk About.",
     body: "Books shape ideas. Business turns ideas into reality. This Business Lunch brings both worlds together through an honest conversation with people who have built their own paths.",
   },
   speakers: {
     eyebrow: "The Speakers",
-    heading: "Two Perspectives, One Table",
+    heading: "Meet our speakers",
     cards: [
       {
         index: "01",
-        name: "Abbos Xalmuratov",
+        name: "Abbos Halmuratov",
         role: "Founder & CEO of TOPAR.UZ",
         positioning: "From books to business.",
         description:
@@ -70,7 +70,6 @@ const en = {
         role: "IFC Course Leader",
         positioning: "",
         description: "[Speaker bio will be added soon]",
-        photoPlaceholder: "[Speaker Photo — To Be Added]",
         linkLabel: "teamuni.uz",
         linkHref: "https://www.teamuni.uz/",
       },
@@ -242,7 +241,7 @@ const ru: Dictionary = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Камерный бизнес-ланч с людьми, которые стоят за бизнесами, идеями и историями, вдохновляющими новое поколение.",
+      "Деловой ланч с основателем и генеральным директором Topar. Идеи и истории, которые вдохновляют новое поколение.",
     dateLine: "25 августа · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Дата",
@@ -254,12 +253,12 @@ const ru: Dictionary = {
   },
   concept: {
     eyebrow: "Концепция",
-    heading: "Один ланч. Две точки зрения. Есть о чём поговорить.",
+    heading: "Один ланч. Есть о чём поговорить.",
     body: "Книги формируют идеи. Бизнес превращает идеи в реальность. Этот бизнес-ланч объединяет оба мира в честном разговоре с людьми, которые построили собственный путь.",
   },
   speakers: {
     eyebrow: "Спикеры",
-    heading: "Два взгляда, один стол",
+    heading: "познакомьтесь с нашими спикерами",
     cards: [
       {
         index: "01",
@@ -277,7 +276,6 @@ const ru: Dictionary = {
         role: "IFC Course Leader",
         positioning: "",
         description: "[Биография спикера будет добавлена в ближайшее время]",
-        photoPlaceholder: "[Фото спикера — будет добавлено]",
         linkLabel: "teamuni.uz",
         linkHref: "https://www.teamuni.uz/",
       },
@@ -422,11 +420,11 @@ const uz: Dictionary = {
   meta: {
     title: "Books, Business & Beyond: The TOPAR Journey — TEAM University",
     description:
-      "Yangi avlodga ilhom beruvchi bizneslar, g‘oyalar va hikoyalar ortidagi insonlar bilan samimiy biznes-lanch. 25-avgust, 13:00, Bon! Cafe. Atigi 20 ta joy.",
+      "Yangi avlodga ilhom beruvchi bizneslar, g‘oyalar va hikoyalar ortidagi insonlar bilan samimiy biznes-tushlik. 25-avgust, 13:00, Bon! Cafe. Atigi 20 ta joy.",
     registerTitle:
       "Joyingizni band qiling — Books, Business & Beyond: The TOPAR Journey",
     registerDescription:
-      "TEAM University biznes-lanchida TOPAR.UZ asoschisi va CEOsi Abbos Xalmuratov bilan bo‘ladigan uchrashuvdagi 20 ta joydan birini band qiling. 25-avgust, 13:00, Bon! Cafe.",
+      "TEAM University biznes-tushlikda TOPAR.UZ asoschisi va CEOsi Abbos Halmuratov bilan bo‘ladigan uchrashuvdagi 20 ta joydan birini band qiling. 25-avgust, 13:00, Bon! Cafe.",
   },
   languages: {
     en: "English",
@@ -448,7 +446,7 @@ const uz: Dictionary = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Yangi avlodga ilhom beruvchi bizneslar, g‘oyalar va hikoyalar ortidagi insonlar bilan samimiy biznes-lanch.",
+      "Topar asoschisi va bosh direktori bilan biznes tushlik, keyingi avlodni ilhomlantiradigan g'oyalar va hikoyalar.",
     dateLine: "25-avgust · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Sana",
@@ -460,16 +458,16 @@ const uz: Dictionary = {
   },
   concept: {
     eyebrow: "Konsepsiya",
-    heading: "Bitta lanch. Ikki nuqtai nazar. Gaplashadigan gap ko‘p.",
-    body: "Kitoblar g‘oyalarni shakllantiradi. Biznes esa g‘oyalarni haqiqatga aylantiradi. Bu biznes-lanch o‘z yo‘lini yaratgan insonlar bilan samimiy suhbat orqali ikkala olamni birlashtiradi.",
+    heading: "Bitta tushlik. Gaplashadigan gap ko‘p.",
+    body: "Kitoblar g‘oyalarni shakllantiradi. Biznes esa g‘oyalarni haqiqatga aylantiradi. Bu biznes-tushlik o‘z yo‘lini yaratgan insonlar bilan samimiy suhbat orqali ikkala olamni birlashtiradi.",
   },
   speakers: {
     eyebrow: "Spikerlar",
-    heading: "Ikki qarash, bitta stol",
+    heading: "Spikerlar bilan tanishing",
     cards: [
       {
         index: "01",
-        name: "Abbos Xalmuratov",
+        name: "Abbos Halmuratov",
         role: "TOPAR.UZ asoschisi va CEOsi",
         positioning: "Kitoblardan biznesga.",
         description:
@@ -483,7 +481,6 @@ const uz: Dictionary = {
         role: "IFC Course Leader",
         positioning: "",
         description: "[Spiker biografiyasi tez orada qo‘shiladi]",
-        photoPlaceholder: "[Spiker fotosurati — qo‘shiladi]",
         linkLabel: "teamuni.uz",
         linkHref: "https://www.teamuni.uz/",
       },
@@ -581,7 +578,7 @@ const uz: Dictionary = {
   },
   register: {
     title: "Joyingizni band qiling",
-    subtitle: "Ushbu biznes-lanch uchun atigi 20 ta joy mavjud.",
+    subtitle: "Ushbu biznes-tushlik uchun atigi 20 ta joy mavjud.",
     fields: {
       firstName: "Ism",
       lastName: "Familiya",
@@ -617,7 +614,7 @@ const uz: Dictionary = {
     },
     full: {
       title: "Barcha joylar band",
-      text: "Qiziqishingiz uchun rahmat. Ushbu biznes-lanch uchun barcha 20 ta joy band qilingan.",
+      text: "Qiziqishingiz uchun rahmat. Ushbu biznes-tushlik uchun barcha 20 ta joy band qilingan.",
       note: "Kelgusi tadbirlar va imkoniyatlar uchun TEAM University yangiliklarini kuzatib boring.",
       back: "Tadbirga qaytish",
     },
