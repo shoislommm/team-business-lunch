@@ -8,6 +8,9 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "framer-motion": "^13.1.0",
     "lucide-react": "^1.31.0",
