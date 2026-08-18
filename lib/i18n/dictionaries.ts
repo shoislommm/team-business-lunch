@@ -48,7 +48,7 @@ const en = {
   concept: {
     eyebrow: "The Concept",
     heading: "One Lunch. A Lot to Talk About.",
-    body: "Books shape ideas. Business turns ideas into reality. This Business Lunch brings both worlds together through an honest conversation with people who have built their own paths.",
+    body: "Books shape ideas. Business turns ideas into reality. This business lunch brings them together in an honest conversation with a person who has built his own path.",
   },
   speakers: {
     eyebrow: "The Speakers",
@@ -254,7 +254,7 @@ const ru: Dictionary = {
   concept: {
     eyebrow: "Концепция",
     heading: "Один ланч. Есть о чём поговорить.",
-    body: "Книги формируют идеи. Бизнес превращает идеи в реальность. Этот бизнес-ланч объединяет оба мира в честном разговоре с людьми, которые построили собственный путь.",
+    body: "Книги формируют идеи. Бизнес воплощает идеи в реальность. Этот бизнес-ланч объединяет их в честном разговоре с человеком, который сам проложил свой путь.",
   },
   speakers: {
     eyebrow: "Спикеры",
@@ -459,7 +459,7 @@ const uz: Dictionary = {
   concept: {
     eyebrow: "Konsepsiya",
     heading: "Bitta tushlik. Gaplashadigan gap ko‘p.",
-    body: "Kitoblar g‘oyalarni shakllantiradi. Biznes esa g‘oyalarni haqiqatga aylantiradi. Bu biznes-tushlik o‘z yo‘lini yaratgan insonlar bilan samimiy suhbat orqali ikkala olamni birlashtiradi.",
+    body: "Kitoblar g‘oyalarni shakllantiradi. Biznes g‘oyalarni hayotga tatbiq etadi. Ushbu biznes-tushlik ularni o‘z yo‘lini o‘zi belgilagan inson bilan samimiy suhbatda birlashtiradi.",
   },
   speakers: {
     eyebrow: "Spikerlar",
