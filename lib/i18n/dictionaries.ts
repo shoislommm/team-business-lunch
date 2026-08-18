@@ -13,7 +13,7 @@ const en = {
     registerTitle:
       "Reserve Your Seat — Books, Business & Beyond: The TOPAR Journey",
     registerDescription:
-      "Reserve one of only 20 seats at the TEAM University Business Lunch with Abbos Halmuratov, Founder & CEO of TOPAR.UZ. 25 August, 13:00, Bon! Cafe.",
+      "Reserve one of only 20 seats at the TEAM University Business Lunch with Abbos Khalmuratov, Founder & CEO of TOPAR.UZ. 25 August, 13:00, Bon! Cafe.",
   },
   languages: {
     en: "English",
@@ -35,7 +35,7 @@ const en = {
     titleTop: "Books, Business & Beyond:",
     titleBottom: "The TOPAR Journey",
     subtitle:
-      "Business Lunch with Abbos Halmuratov, Founder and CEO of Topar, ideas and stories that inspire the next generation.",
+      "Business Lunch with Abbos Khalmuratov, Founder and CEO of Topar, ideas and stories that inspire the next generation.",
     dateLine: "25 August · 13:00",
     venueLine: "Bon! Cafe",
     dateLabel: "Date",
@@ -56,7 +56,7 @@ const en = {
     cards: [
       {
         index: "01",
-        name: "Abbos Halmuratov",
+        name: "Abbos Khalmuratov",
         role: "Founder & CEO of TOPAR.UZ",
         positioning: "From books to business.",
         description:
