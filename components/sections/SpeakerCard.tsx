@@ -17,6 +17,8 @@ export interface SpeakerCardData {
   photo?: string;
   /** Translated alt text for the photo (name + role). */
   photoAlt?: string;
+  photoPosition?: string;
+  photoZoom?: number;
 }
 
 function initialsOf(name: string): string {
@@ -57,6 +59,11 @@ export function SpeakerCard({ speaker }: { speaker: SpeakerCardData }) {
               alt={speaker.photoAlt ?? speaker.name}
               loading="lazy"
               className="h-full w-full object-cover"
+              style={{
+                objectPosition: speaker.photoPosition ?? "center",
+                transform: `scale(${speaker.photoZoom ?? 1})`,
+                transformOrigin: speaker.photoPosition ?? "center",
+              }}
             />
           ) : (
             <div className="flex h-full w-full flex-col items-center justify-center gap-4">

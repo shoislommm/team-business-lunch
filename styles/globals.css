@@ -15,9 +15,16 @@
   }
 
   body {
-    @apply bg-navy text-white font-sans antialiased;
+    @apply bg-navy text-white antialiased;
   }
 
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+  
   ::selection {
     @apply bg-red text-white;
   }

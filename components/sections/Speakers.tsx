@@ -2,7 +2,11 @@
 
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { Reveal } from "@/components/ui/Reveal";
-import { speakerPhotoFor } from "@/lib/speakers";
+import {
+  speakerPhotoFor,
+  speakerPhotoPositionFor,
+  speakerPhotoZoomFor,
+} from "@/lib/speakers";
 import { SpeakerCard, type SpeakerCardData } from "./SpeakerCard";
 
 export function Speakers() {
@@ -15,7 +19,10 @@ export function Speakers() {
           <p className="text-xs font-bold uppercase tracking-eyebrow text-red">
             {t.speakers.eyebrow}
           </p>
-          <span aria-hidden="true" className="mt-4 block h-1 w-14 rounded-full bg-red" />
+          <span
+            aria-hidden="true"
+            className="mt-4 block h-1 w-14 rounded-full bg-red"
+          />
           <h2 className="mt-6 max-w-2xl font-display text-3xl font-extrabold uppercase tracking-tight text-balance text-white sm:text-4xl lg:text-5xl">
             {t.speakers.heading}
           </h2>
@@ -29,6 +36,8 @@ export function Speakers() {
                 ...speaker,
                 photo: speakerPhotoFor(speaker.index),
                 photoAlt: `${speaker.name}, ${speaker.role}`,
+                photoPosition: speakerPhotoPositionFor(speaker.index),
+                photoZoom: speakerPhotoZoomFor(speaker.index),
               }}
             />
           ))}

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
@@ -74,10 +75,12 @@ export function Navbar() {
           className="leading-none"
           onClick={() => setMenuOpen(false)}
         >
-          <img
+          <Image
             src="https://static.tildacdn.com/tild3635-6237-4131-b536-663834363036/ChatGPT_Image_12__20.png"
             alt="TEAM University logo"
             className="h-10 w-auto"
+            width={100}
+            height={40}
           />
         </a>
 

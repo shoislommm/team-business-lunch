@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/components/providers/LanguageProvider";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
@@ -26,13 +27,15 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
-            <a href="https://teamuni.uz" target="_blank" rel="noopener noreferrer" className="leading-none">
-              <img
+            <Link href="https://teamuni.uz" target="_blank" rel="noopener noreferrer" className="leading-none">
+              <Image
                 src="https://static.tildacdn.com/tild6564-3335-4636-b730-323965336565/Team_Uni_LOGO.png"
                 alt="TEAM University logo"
                 className="h-10 w-auto"
+                width={100}
+                height={40}
               />
-            </a>
+            </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">
               {t.footer.tagline}
             </p>

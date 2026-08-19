@@ -19,7 +19,7 @@ const sans = Manrope({
 
 export default function App({ Component, pageProps }: AppProps) {
   return (
-    <div className={`${display.variable} ${sans.variable}`}>
+    <div className={`${display.variable} ${sans.variable} font-sans`}>
       <LanguageProvider>
         <Component {...pageProps} />
       </LanguageProvider>
