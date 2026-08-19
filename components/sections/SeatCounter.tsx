@@ -32,11 +32,11 @@ export function SeatCounter({ reserved }: SeatCounterProps) {
       />
       <div className="relative mx-auto max-w-5xl px-5 py-24 text-center sm:px-8 lg:py-32">
         <Reveal>
-          <p className="font-display text-5xl font-black uppercase leading-none tracking-tight text-balance text-white sm:text-7xl lg:text-8xl">
+          <p className="font-display font-black uppercase leading-none tracking-tight text-balance text-white text-[clamp(2rem,8vw,5rem)]">
             {hasLiveCount ? (
               <>
-                {remaining}
-                <span className="text-white/35"> / {EVENT_CAPACITY}</span>
+                <span className="text-navy">{remaining}</span>
+                <span className="text-navy"> / {EVENT_CAPACITY}</span>
               </>
             ) : (
               <>
@@ -54,7 +54,7 @@ export function SeatCounter({ reserved }: SeatCounterProps) {
             aria-hidden="true"
             className="mx-auto mt-6 block h-1.5 w-16 rounded-full bg-red"
           />
-          <p className="mt-6 text-xl font-semibold text-navy/65 sm:text-2xl">
+          <p className="mt-6 text-[clamp(1.125rem,3vw,1.5rem)] font-semibold text-navy/70">
             {t.seats.tagline}
           </p>
         </Reveal>

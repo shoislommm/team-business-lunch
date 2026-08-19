@@ -1,15 +1,9 @@
 import type { Lang } from "./types";
 
-/**
- * Central i18n dictionary — single source of truth for ALL UI strings.
- * `en` is the canonical shape; `ru` and `uz` are typed as `Dictionary`,
- * so the typechecker enforces identical key structure across languages.
- */
 const en = {
   meta: {
     title: "Books, Business & Beyond: The TOPAR Journey — TEAM University",
-    description:
-      "Business Lunch with Founder and CEO of Topar",
+    description: "Business Lunch with Founder and CEO of Topar",
     registerTitle:
       "Reserve Your Seat — Books, Business & Beyond: The TOPAR Journey",
     registerDescription:
@@ -148,6 +142,7 @@ const en = {
     photoPlaceholder: "[Venue photo to be added]",
     photoAlt: "Bon! Cafe",
     cta: "Reserve Your Seat",
+    address: "Get Direction",
   },
   seats: {
     big: {
@@ -354,6 +349,7 @@ const ru: Dictionary = {
     photoPlaceholder: "[Фото площадки будет добавлено]",
     photoAlt: "Bon! Cafe",
     cta: "Забронировать место",
+    address: "Узнать направление",
   },
   seats: {
     big: {
@@ -559,6 +555,7 @@ const uz: Dictionary = {
     photoPlaceholder: "[Tadbir joyi fotosurati qo‘shiladi]",
     photoAlt: "Bon! Cafe",
     cta: "Joyingizni band qiling",
+    address: "Yo'nalishni olish",
   },
   seats: {
     big: {
